@@ -1,0 +1,5 @@
+{
+  "name": "Scoreboard Night",
+  "description": "A fast, offline-first Game Score Tracker for group games supporting individual players, teams, live rankings, inline score editing, and full undoable score history.",
+  "requestFramePermissions": []
+}
